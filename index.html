@@ -1,0 +1,44 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>祖父张基栋抗战与从军生平纪略</title>
+<style>
+body{margin:0;background:#f4f0e7;color:#29271f;border-top:5px solid #873729;font:16px system-ui}
+header,main{max-width:940px;margin:auto;text-align:center}
+header{padding:32px 8px 20px}small{letter-spacing:.25em;color:#873729}
+h1{font: bold clamp(21px,5vw,40px)/1.5 "Songti SC",SimSun,serif;margin:12px 0 20px}
+a{color:#803124;text-underline-offset:4px}
+header a{display:inline-block;padding:11px 16px}
+a[download]{background:#803124;color:white;border-radius:4px;text-decoration:none}
+nav{position:sticky;top:0;background:#f4f0e7f7;text-align:center;border-block:1px solid #d9d2c4}
+nav a{display:inline-block;line-height:46px;width:min(12vw,54px);text-decoration:none}
+nav a:hover,nav a[aria-current]{background:#803124;color:white}
+figure{margin:20px 0 36px;scroll-margin-top:55px}
+img{width:100%;height:auto;display:block;box-shadow:0 3px 16px #39281219}
+figcaption{margin-top:12px;color:#685d50;font-size:14px}
+main{padding-bottom:42px}
+</style>
+<header id="top"><small>纪念版 · 全七页</small>
+<h1>祖父张基栋抗战与从军生平纪略</h1>
+<a download href="张基栋抗战与从军生平纪略_纪念版_修正版.pdf">下载全文 PDF（27.2 MB）</a>
+<a href="张基栋抗战与从军生平纪略_纪念版_修正版.pdf">打开原件</a></header>
+<nav aria-label="跳转到指定页"><a href="#p1" aria-label="第1页">1</a><a href="#p2" aria-label="第2页">2</a><a href="#p3" aria-label="第3页">3</a><a href="#p4" aria-label="第4页">4</a><a href="#p5" aria-label="第5页">5</a><a href="#p6" aria-label="第6页">6</a><a href="#p7" aria-label="第7页">7</a></nav>
+<main>
+<figure id="p1"><img src="pages/1.png" width="1786" height="2526" alt="纪略原文第1页"><figcaption>第 1 页 / 共 7 页</figcaption></figure>
+<figure id="p2"><img src="pages/2.png" width="1786" height="2526" alt="纪略原文第2页" loading="lazy"><figcaption>第 2 页 / 共 7 页</figcaption></figure>
+<figure id="p3"><img src="pages/3.png" width="1786" height="2526" alt="纪略原文第3页" loading="lazy"><figcaption>第 3 页 / 共 7 页</figcaption></figure>
+<figure id="p4"><img src="pages/4.png" width="1786" height="2526" alt="纪略原文第4页" loading="lazy"><figcaption>第 4 页 / 共 7 页</figcaption></figure>
+<figure id="p5"><img src="pages/5.png" width="1786" height="2526" alt="纪略原文第5页" loading="lazy"><figcaption>第 5 页 / 共 7 页</figcaption></figure>
+<figure id="p6"><img src="pages/6.png" width="1786" height="2526" alt="纪略原文第6页" loading="lazy"><figcaption>第 6 页 / 共 7 页</figcaption></figure>
+<figure id="p7"><img src="pages/7.png" width="1786" height="2526" alt="纪略原文第7页" loading="lazy"><figcaption>第 7 页 / 共 7 页</figcaption></figure>
+<a href="#top">回到顶部 ↑</a></main>
+<script>
+const links=document.querySelectorAll('nav a'),pages=document.querySelectorAll('figure')
+function mark(){
+ let current=0
+ pages.forEach((page,i)=>{if(page.getBoundingClientRect().top<innerHeight*.5)current=i})
+ links.forEach((a,i)=>i===current?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))
+}
+addEventListener('scroll',mark,{passive:true});mark()
+</script></html>
